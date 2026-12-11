@@ -1,0 +1,9 @@
+sim_s,carton,sensor,support,first_normal_N
+4.665,1,/World/Cartons/carton_1,/World/Workcell/case_4_by_2/floor,42.555789947509766
+9.425,2,/World/Cartons/carton_2,/World/Workcell/case_4_by_2/floor,42.555789947509766
+14.185,3,/World/Cartons/carton_3,/World/Workcell/case_4_by_2/floor,42.555789947509766
+18.945,4,/World/Cartons/carton_4,/World/Workcell/case_4_by_2/floor,42.5557861328125
+23.705,5,/World/Cartons/carton_5,/World/Cartons/carton_1,40.059383392333984
+28.465,6,/World/Cartons/carton_6,/World/Cartons/carton_2,40.05937576293945
+33.225,7,/World/Cartons/carton_7,/World/Cartons/carton_3,40.059383392333984
+37.985,8,/World/Cartons/carton_8,/World/Cartons/carton_4,40.05302810668945

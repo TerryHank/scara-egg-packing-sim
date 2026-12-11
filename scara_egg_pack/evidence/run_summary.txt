@@ -1,0 +1,8 @@
+ROS_DISTRO=humble
+Gazebo sim seconds=41
+main frames=494
+attach=8 release=8 rejected=0
+top frames=494
+ROS2 clock callbacks=8200
+ROS2 image callbacks=494
+ROS2 pose callbacks=2050

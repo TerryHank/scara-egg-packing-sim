@@ -1,0 +1,31 @@
+{
+  "tests": {
+    "OpenUSD_scene_reopened": true,
+    "MaterialX_document_validated": true,
+    "ovstage_population_passed": true,
+    "PhysX_CPU_box_stack_passed": true
+  },
+  "versions": {
+    "usd-core": "26.11",
+    "materialx": "1.39.6",
+    "ovstage": "0.4.0.1794520352",
+    "ovphysx": "0.8.1.45833638316",
+    "warp-lang": "1.20.0"
+  },
+  "usd_prim_count": 18,
+  "steps": 240,
+  "rate_hz": 120,
+  "initial_center_z_m": [
+    0.30000001192092896,
+    0.5299999713897705
+  ],
+  "expected_center_z_m": [
+    0.037,
+    0.111
+  ],
+  "final_center_z_m": [
+    0.036997515708208084,
+    0.11098372936248779
+  ],
+  "scope": "CPU physics with two cuboid cartons in an open box; no robot, rendering or Gazebo playback."
+}

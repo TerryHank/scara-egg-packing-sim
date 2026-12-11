@@ -1,0 +1,12 @@
+materialx==1.39.6
+newton-usd-schemas==0.9.0
+numpy==2.5.5
+omniverse-kit==110.4.2.399290
+ovphysx==0.8.1.45833638316
+ovstage==0.4.0.1794520352
+ovstorage==0.3.0
+ovstream==0.5.7
+packaging==23.2
+physx-usd-schemas==25.11.2.72696984
+usd-core==26.11
+warp-lang==1.20.0

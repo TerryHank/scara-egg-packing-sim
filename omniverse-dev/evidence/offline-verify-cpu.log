@@ -1,0 +1,44 @@
+[project]/tests/cpu_acceptance.py:77: DeprecationWarning: PhysX(config=...) is deprecated; use ovphysx.set_global_config() for settings with a GlobalConfigKey before constructing PhysX. Carbonite-only settings still use PhysXConfig.carbonite_overrides.
+  physx = PhysX(config=PhysXConfig(num_threads=2))
+[Warning] [omni.physx] GPU broadphase requires a CUDA context manager; falling back to ePABP.
+[runtime]/cpu/lib/python3.12/site-packages/ovphysx/api.py:6123: RuntimeWarning: ovphysx is in CPU-only mode, but the installed Warp was built with CUDA. Building the warp.array for a read or write group initializes the Warp runtime, which opens the CUDA driver. Install a CPU-only Warp to keep these Python paths driverless: `conda install -c conda-forge "warp-lang=*=*cpu*"`, or build Warp from source with no CUDA toolkit configured. ovphysx's own code touches no CUDA driver either way.
+  _warn_if_warp_build_breaks_cpu_mode(wp)
+Warp CUDA warning: Could not find or load the NVIDIA CUDA driver. GPU execution will not be available.
+Warp 1.20.0 initialized:
+   CUDA Toolkit 13.4, CUDA driver not available (NVRTC compilation available)
+   Devices:
+     "cpu"      : "CPU"
+   Kernel cache:
+     [runtime]/warp-cache/1.20.0
+{
+  "tests": {
+    "OpenUSD_scene_reopened": true,
+    "MaterialX_document_validated": true,
+    "ovstage_population_passed": true,
+    "PhysX_CPU_box_stack_passed": true
+  },
+  "versions": {
+    "usd-core": "26.11",
+    "materialx": "1.39.6",
+    "ovstage": "0.4.0.1794520352",
+    "ovphysx": "0.8.1.45833638316",
+    "warp-lang": "1.20.0"
+  },
+  "usd_prim_count": 18,
+  "steps": 240,
+  "rate_hz": 120,
+  "initial_center_z_m": [
+    0.30000001192092896,
+    0.5299999713897705
+  ],
+  "expected_center_z_m": [
+    0.037,
+    0.111
+  ],
+  "final_center_z_m": [
+    0.036997515708208084,
+    0.11098372936248779
+  ],
+  "scope": "CPU physics with two cuboid cartons in an open box; no robot, rendering or Gazebo playback."
+}
+{"ovstorage": "local USD round trip passed", "bytes": 4254, "sha256": "3b463f7fb8ee68c3bede60bdfbcaeeb8791a869ba1855e88cc446402f6700d4c"}

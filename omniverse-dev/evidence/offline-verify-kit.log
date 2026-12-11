@@ -1,0 +1,34 @@
+
+By installing or using Omniverse Kit, I agree to the terms of NVIDIA OMNIVERSE LICENSE AGREEMENT (EULA)
+in https://docs.omniverse.nvidia.com/platform/latest/common/NVIDIA_Omniverse_License_Agreement.html
+
+Do you accept the EULA? (Yes/No): The EULA was accepted.
+
+2026-12-11T08:55:46Z [4ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available.
+[0.174s] [ext: dawson.omniverse.smoke-1.0.0] startup
+KIT_EXTENSION_STARTED dawson.omniverse.smoke-1.0.0
+KIT_CAPTURE version=110.4.2.399290 local_extension=pass
+2026-12-11T08:55:46Z [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available.
+[0.040s] [ext: omni.kit.async_engine-0.0.6] startup
+[0.052s] [ext: omni.client.lib-1.1.1] startup
+[0.080s] [ext: omni.client-1.3.0] startup
+[0.086s] [ext: omni.usd.config-1.0.8] startup
+2026-12-11T08:55:46Z [58ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+[0.089s] [ext: omni.usd.libs-1.0.3] startup
+[0.156s] [ext: omni.usd.schema.audio-0.0.1] startup
+[0.276s] [ext: omni.assets.plugins-0.0.0] startup
+[0.278s] [ext: carb.audio-0.1.0] startup
+[0.281s] [ext: dawson.omniverse.smoke-1.0.0] startup
+KIT_EXTENSION_STARTED dawson.omniverse.smoke-1.0.0
+[0.282s] [ext: omni.graph.exec-0.9.6] startup
+[0.282s] [ext: omni.kit.actions.core-1.2.1] startup
+[0.285s] [ext: omni.kit.audiodeviceenum-1.0.2] startup
+[0.287s] [ext: omni.kit.commands-1.6.2] startup
+[0.292s] [ext: omni.kit.exec.core-0.13.7] startup
+[0.294s] [ext: omni.kit.usd_undo-0.1.8] startup
+[0.295s] [ext: omni.timeline-1.1.2] startup
+[0.297s] [ext: omni.usd_resolver-1.0.0] startup
+[0.300s] [ext: omni.usd.core-1.10.46] startup
+[0.303s] [ext: omni.usd-1.20.1] startup
+2026-12-11T08:55:46Z [387ms] [Warning] [carb.audio.device] audio device is misconfigured or broken {deviceIndex = 0, name = 'default'} (The device is likely misconfigured, check your $HOME/.asoundrc)
+KIT_USD_PASS prims=18 edit_export_reopen=pass

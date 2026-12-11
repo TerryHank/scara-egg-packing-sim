@@ -1,0 +1,6 @@
+[package]
+title = "Omniverse CPU installation smoke test"
+version = "1.0.0"
+category = "Testing"
+[[python.module]]
+name = "dawson_omni_smoke"

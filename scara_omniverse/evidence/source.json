@@ -1,0 +1,6 @@
+{
+  "name": "SCARA_两层八盒_Humble工程.zip",
+  "sha256": "c7beb6c24897979547afb8e3c9b5020949eb07c3df72ac6a1764d6704e0ecd62",
+  "bytes": 1781780,
+  "use": "SDF geometry, Epson/Robotiq meshes, original motion/IK, and arm parity regression only. No reference carton poses loaded."
+}

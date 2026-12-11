@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<materialx version="1.39">
+  <standard_surface name="carton" type="surfaceshader">
+    <input name="base_color" type="color3" value="1, 0.75, 0.09" />
+  </standard_surface>
+</materialx>

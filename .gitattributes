@@ -1,0 +1,5 @@
+*.usdc -text -diff
+*.stl -text -diff
+*.obj -text
+*.csv -text
+*.usda -text

@@ -1,0 +1,152 @@
+[Warning] [omni.physx] GPU broadphase requires a CUDA context manager; falling back to ePABP.
+[runtime]/cpu/lib/python3.12/site-packages/ovphysx/api.py:632: RuntimeWarning: ovphysx is in CPU-only mode, but the installed Warp was built with CUDA. Building the warp.array for a read or write group initializes the Warp runtime, which opens the CUDA driver. Install a CPU-only Warp to keep these Python paths driverless: `conda install -c conda-forge "warp-lang=*=*cpu*"`, or build Warp from source with no CUDA toolkit configured. ovphysx's own code touches no CUDA driver either way.
+  _warn_if_warp_build_breaks_cpu_mode(wp)
+Warp CUDA warning: Could not find or load the NVIDIA CUDA driver. GPU execution will not be available.
+Warp 1.20.0 initialized:
+   CUDA Toolkit 13.4, CUDA driver not available (NVRTC compilation available)
+   Devices:
+     "cpu"      : "CPU"
+   Kernel cache:
+     [runtime]/warp-cache/1.20.0
+[project]/run_cpu.py:120: DeprecationWarning: ovphysx contact bindings are deprecated and will be removed in a future release; use PhysX.query (contacts= for filters) and PhysX.read on CONTACT_SENSOR.
+  b=stack.enter_context(e.phys.create_contact_binding(sensor_patterns=[NAMES[i]],filter_patterns=[f],filters_per_sensor=1,max_contact_data_count=64))
+ARM_SDF_PARITY {"samples": 2049, "max_link_TCP_difference_m": 5.548481571961498e-10, "max_IK_joint_difference_in_rad_or_m": 6.974729999995911e-05}
+NVIDIA_PHYSX_CPU_PACK_PASS 8/8
+{
+  "engine": "NVIDIA ovphysx 0.8.1.45833638316",
+  "device": "CPU",
+  "duration_s": 41.0,
+  "steps": 8200,
+  "hz": 200,
+  "pose_samples": 16408,
+  "cartons_placed": 8,
+  "phase": "Kinematic feed/grasp/transfer, then unforced dynamic landing",
+  "scara_geometry_and_ik_parity": {
+    "samples": 2049,
+    "max_link_TCP_difference_m": 5.548481571961498e-10,
+    "max_IK_joint_difference_in_rad_or_m": 6.974729999995911e-05
+  },
+  "placement": [
+    {
+      "carton": 1,
+      "layer": 1,
+      "slot": 1,
+      "position_m": [
+        0.0980006,
+        0.0,
+        0.8649991
+      ],
+      "final_error_mm": 0.0011,
+      "final_speed_m_s": 0.0,
+      "support": "/World/Workcell/case_4_by_2/floor",
+      "support_first_s": 4.665,
+      "support_peak_normal_N": 45.386
+    },
+    {
+      "carton": 2,
+      "layer": 1,
+      "slot": 2,
+      "position_m": [
+        0.2300007,
+        0.0,
+        0.8649992
+      ],
+      "final_error_mm": 0.0011,
+      "final_speed_m_s": 0.0,
+      "support": "/World/Workcell/case_4_by_2/floor",
+      "support_first_s": 9.425,
+      "support_peak_normal_N": 45.386
+    },
+    {
+      "carton": 3,
+      "layer": 1,
+      "slot": 3,
+      "position_m": [
+        0.3620006,
+        0.0,
+        0.8649992
+      ],
+      "final_error_mm": 0.001,
+      "final_speed_m_s": 0.0,
+      "support": "/World/Workcell/case_4_by_2/floor",
+      "support_first_s": 14.185,
+      "support_peak_normal_N": 45.386
+    },
+    {
+      "carton": 4,
+      "layer": 1,
+      "slot": 4,
+      "position_m": [
+        0.4940007,
+        0.0,
+        0.8649992
+      ],
+      "final_error_mm": 0.0011,
+      "final_speed_m_s": 0.0,
+      "support": "/World/Workcell/case_4_by_2/floor",
+      "support_first_s": 18.945,
+      "support_peak_normal_N": 45.381
+    },
+    {
+      "carton": 5,
+      "layer": 2,
+      "slot": 1,
+      "position_m": [
+        0.0980019,
+        1e-07,
+        0.9389945
+      ],
+      "final_error_mm": 0.0059,
+      "final_speed_m_s": 0.0,
+      "support": "/World/Cartons/carton_1",
+      "support_first_s": 23.705,
+      "support_peak_normal_N": 40.059
+    },
+    {
+      "carton": 6,
+      "layer": 2,
+      "slot": 2,
+      "position_m": [
+        0.2300019,
+        1e-07,
+        0.9389945
+      ],
+      "final_error_mm": 0.0058,
+      "final_speed_m_s": 0.0,
+      "support": "/World/Cartons/carton_2",
+      "support_first_s": 28.465,
+      "support_peak_normal_N": 40.059
+    },
+    {
+      "carton": 7,
+      "layer": 2,
+      "slot": 3,
+      "position_m": [
+        0.3620019,
+        1e-07,
+        0.9389945
+      ],
+      "final_error_mm": 0.0059,
+      "final_speed_m_s": 0.0,
+      "support": "/World/Cartons/carton_3",
+      "support_first_s": 33.225,
+      "support_peak_normal_N": 40.059
+    },
+    {
+      "carton": 8,
+      "layer": 2,
+      "slot": 4,
+      "position_m": [
+        0.494002,
+        1e-07,
+        0.9389945
+      ],
+      "final_error_mm": 0.0058,
+      "final_speed_m_s": 0.0,
+      "support": "/World/Cartons/carton_4",
+      "support_first_s": 37.985,
+      "support_peak_normal_N": 40.053
+    }
+  ],
+  "run_seconds_wall": 12.336
+}

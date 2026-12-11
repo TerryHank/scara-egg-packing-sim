@@ -1,0 +1,80 @@
+{
+  "four_cartons_settled": true,
+  "samples": 6620,
+  "camera": {
+    "main": {
+      "frames": 251,
+      "first_s": 0.01,
+      "last_s": 16.505,
+      "max_gap_s": 0.07000000000000028
+    },
+    "top": {
+      "frames": 251,
+      "first_s": 0.01,
+      "last_s": 16.505,
+      "max_gap_s": 0.07000000000000028
+    }
+  },
+  "slots": [
+    {
+      "slot": 1,
+      "release_sim_s": 4.12,
+      "release_fall_mm": 12.55,
+      "center_final_m": [
+        0.117,
+        -9.43398281e-20,
+        0.73299926
+      ],
+      "target_xy_m": [
+        0.117,
+        0.0
+      ],
+      "samples": 1655
+    },
+    {
+      "slot": 2,
+      "release_sim_s": 7.57,
+      "release_fall_mm": 12.55,
+      "center_final_m": [
+        0.231,
+        6.78383406e-19,
+        0.73299926
+      ],
+      "target_xy_m": [
+        0.231,
+        0.0
+      ],
+      "samples": 1655
+    },
+    {
+      "slot": 3,
+      "release_sim_s": 11.02,
+      "release_fall_mm": 12.76,
+      "center_final_m": [
+        0.345,
+        -4.37205673e-19,
+        0.73299926
+      ],
+      "target_xy_m": [
+        0.345,
+        0.0
+      ],
+      "samples": 1655
+    },
+    {
+      "slot": 4,
+      "release_sim_s": 14.47,
+      "release_fall_mm": 12.55,
+      "center_final_m": [
+        0.459,
+        -4.52986153e-19,
+        0.732994202
+      ],
+      "target_xy_m": [
+        0.459,
+        0.0
+      ],
+      "samples": 1655
+    }
+  ]
+}
